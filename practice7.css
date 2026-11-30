@@ -1,0 +1,538 @@
+* {
+    box-sizing: border-box;
+}
+
+.page-intro {
+    text-align: center;
+    background: #e9ecef;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.page-intro h1 {
+    margin: 0 0 10px 0;
+}
+
+.page-intro p {
+    margin: 0;
+    color: #555;
+}
+
+.images {
+    text-align: center;
+}
+
+.images img {
+    margin: 0 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- Панель инструментов (поиск, фильтр, сортировка) ---------- */
+
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.toolbar input[type="text"],
+.toolbar input[type="search"],
+.toolbar select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.toolbar label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.toolbar input[type="text"]:first-of-type,
+.toolbar input[type="search"]:first-of-type {
+    flex: 1;
+    min-width: 200px;
+}
+
+.toolbar button {
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 14px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.toolbar button:hover {
+    background: #0056b3;
+}
+
+/* ---------- Карточки ---------- */
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.card .card-category {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: bold;
+    color: #0056b3;
+    background: #e7f1ff;
+    border-radius: 12px;
+    padding: 2px 10px;
+    margin-bottom: 10px;
+}
+
+.card .card-difficulty {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.card pre {
+    background: #f8f9fa;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 10px;
+    overflow-x: auto;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.card-actions {
+    margin-top: auto;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.card-actions a,
+.card-actions button {
+    text-decoration: none;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 14px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.card-actions a:hover,
+.card-actions button:hover {
+    background: #0056b3;
+}
+
+.card .more-content {
+    display: none;
+    margin-top: 10px;
+    border-top: 1px dashed #ccc;
+    padding-top: 10px;
+    font-size: 14px;
+    color: #444;
+}
+
+.card .more-content.visible {
+    display: block;
+}
+
+.empty-result {
+    text-align: center;
+    color: #777;
+    padding: 30px;
+    border: 1px dashed #ccc;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+/* ---------- Кнопки перехода между страницами ---------- */
+
+.page-links {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.btn-nav {
+    display: inline-block;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin: 5px;
+}
+
+.btn-nav:hover {
+    background: #0056b3;
+}
+
+/* ---------- FAQ (раскрывающиеся блоки) ---------- */
+
+.faq-section {
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 30px 0;
+}
+
+.faq-section details {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+.faq-section summary {
+    padding: 12px 15px;
+    cursor: pointer;
+    font-weight: bold;
+    user-select: none;
+}
+
+.faq-section summary:hover {
+    background: #eef4fb;
+}
+
+.faq-section details p {
+    margin: 0;
+    padding: 0 15px 12px 15px;
+    color: #444;
+}
+
+/* ---------- Форма обратной связи ---------- */
+
+.feedback-section {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.feedback-section .form-group {
+    margin-bottom: 15px;
+}
+
+.feedback-section label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.feedback-section input,
+.feedback-section select,
+.feedback-section textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.feedback-section textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.feedback-section button {
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.feedback-section button:hover {
+    background: #0056b3;
+}
+
+.draft-hint {
+    font-size: 13px;
+    color: #777;
+    margin-top: 8px;
+}
+
+/* ---------- Раздел «Мои записи» (практика 8) ---------- */
+
+.saved-section {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 30px 0;
+}
+
+.saved-section h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.saved-section form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.saved-section label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.saved-section input,
+.saved-section textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.saved-section textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.saved-section button[type="submit"] {
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.saved-section button[type="submit"]:hover {
+    background: #0056b3;
+}
+
+.notes-list {
+    max-width: 700px;
+    margin: 20px auto 0 auto;
+}
+
+.note-item {
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 12px;
+}
+
+.note-item h3 {
+    margin: 0 0 8px 0;
+    font-size: 17px;
+    word-break: break-word;
+}
+
+.note-item .note-description {
+    margin: 0 0 8px 0;
+    color: #444;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.note-item .note-date {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.note-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.note-actions button {
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.note-actions button.note-delete {
+    background: #c0392b;
+}
+
+.note-actions button:hover {
+    filter: brightness(0.9);
+}
+
+.note-edit-form input,
+.note-edit-form textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.note-edit-form .note-edit-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.notes-empty {
+    text-align: center;
+    color: #777;
+    padding: 20px;
+    border: 1px dashed #ccc;
+    border-radius: 8px;
+}
+
+.contact-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: #fff;
+}
+
+.schedule-table th,
+.schedule-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+.schedule-table th {
+    background: #e9ecef;
+}
+
+pre, table, code, img {
+    max-width: 100%;
+}
+
+pre {
+    overflow-x: auto;
+}
+
+.card, .form-section, .content-wrapper, section, p, li {
+    overflow-wrap: break-word;
+}
+
+.nav-toggle {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    nav {
+        margin: 10px;
+        padding: 10px;
+        position: relative;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .nav-toggle:checked ~ ul {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .form-section, .content-wrapper {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    #material-filter {
+        min-height: 20px;
+    }
+
+    #ref-sort {
+        overflow: visible;
+        min-height: 20px;
+    }
+}
+
+.feedback-section .message {
+    margin-top: 15px;
+    padding: 12px 15px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+.feedback-section .message.success {
+    background: #e8f8f0;
+    color: #1e8449;
+    border: 1px solid #9fd8b7;
+}
+
+.site-nav {
+        display: none; /* Скрываем меню на телефонах по умолчанию */
+        flex-direction: column;
+        width: 100%;
+        background: #f8f9fa;
+        position: absolute;
+        top: 60px; /* Под шапкой */
+        left: 0;
+        z-index: 100;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .site-nav.active {
+        display: flex; /* Показываем, когда добавлен класс active */
+    }
+
+    .site-nav a {
+        padding: 15px;
+        border-bottom: 1px solid #ddd;
+    }

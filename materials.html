@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Материалы — Сайт для изучения HTML-верстки</title>
+    <link rel="stylesheet" href="style.css?v=1.0">
+    <link rel="stylesheet" href="practice7.css?v=1.0">
+    <link rel = "icon" href = "images/html.png">
+</head>
+<body>
+    <header class="site-header">
+        <button type="button" class="burger" aria-label="Меню">&#8801;</button>
+        <nav class="site-nav">
+            <a href="index.html">Главная</a>
+            <a href="materials.html" class="active">Материалы</a>
+            <a href="reference.html">Справочник</a>
+            <a href="contacts.html">Контакты</a>
+        </nav>
+    </header>
+    <main class="container">
+
+        <section class="page-intro">
+            <h1>Учебные материалы</h1>
+            <p>Подборка уроков по HTML и CSS: от первых тегов до адаптивной верстки.
+               Используйте поиск и фильтры, чтобы найти нужную тему.</p>
+        </section>
+
+        <section>
+            <h2>Список уроков</h2>
+
+            <!-- Панель управления -->
+            <div class="toolbar tools-panel">
+                <button type="button" class="filter-btn active" data-filter="all">Все категории</button>
+                <button type="button" class="filter-btn" data-filter="html">HTML</button>
+                <button type="button" class="filter-btn" data-filter="css">CSS</button>
+                <button type="button" class="filter-btn" data-filter="practice">Практика</button>
+
+                <input type="search" id="material-search" placeholder="Поиск по урокам" aria-label="Поиск по урокам">
+
+                <label for="material-sort">Сортировка:</label>
+                <select id="material-sort">
+                    <option value="default">По умолчанию</option>
+                    <option value="alpha">По алфавиту (А–Я)</option>
+                    <option value="alpha-desc">По алфавиту (Я–А)</option>
+                </select>
+            </div>
+
+            <!-- Сетка карточек -->
+            <div class="cards-grid" id="cards-container">
+                <article class="card" data-category="html">
+                    <span class="card-category">HTML</span>
+                    <h3>Основы HTML</h3>
+                    <p>Структура документа, теги, атрибуты и первый файл index.html.</p>
+                    <div class="card-actions">
+                        <button type="button" class="btn-more">Подробнее</button>
+                    </div>
+                    <div class="more-content">
+                        <p>Узнаете, что такое DOCTYPE, из чего состоит html-документ и как браузер читает разметку.</p>
+                        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;&lt;title&gt;Моя страница&lt;/title&gt;&lt;/head&gt;
+  &lt;body&gt;&lt;h1&gt;Привет!&lt;/h1&gt;&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                    </div>
+                </article>
+
+                <article class="card" data-category="html">
+                    <span class="card-category">HTML</span>
+                    <h3>Теги и атрибуты</h3>
+                    <p>Заголовки, абзацы, списки, ссылки и картинки — рабочие лошадки верстки.</p>
+                    <div class="card-actions">
+                        <button type="button" class="btn-more">Подробнее</button>
+                    </div>
+                    <div class="more-content">
+                        <p>Поймете разницу между блочными и строчными элементами и научитесь правильно вкладывать теги.</p>
+                        <pre><code>&lt;a href="page.html"&gt;Ссылка&lt;/a&gt;
+&lt;img src="photo.png" alt="Фото"&gt;</code></pre>
+                    </div>
+                </article>
+
+                <article class="card" data-category="css">
+                    <span class="card-category">CSS</span>
+                    <h3>Селекторы и стили</h3>
+                    <p>Как CSS находит элементы на странице и меняет их оформление.</p>
+                    <div class="card-actions">
+                        <button type="button" class="btn-more">Подробнее</button>
+                    </div>
+                    <div class="more-content">
+                        <p>Селекторы по тегу, классу и id; каскад и специфичность — почему одно правило побеждает другое.</p>
+                        <pre><code>.card {
+  color: #333;
+  border-radius: 10px;
+}</code></pre>
+                    </div>
+                </article>
+
+                <article class="card" data-category="css">
+                    <span class="card-category">CSS</span>
+                    <h3>Flexbox-верстка</h3>
+                    <p>Гибкие контейнеры: выравнивание, направление и распределение места.</p>
+                    <div class="card-actions">
+                        <button type="button" class="btn-more">Подробнее</button>
+                    </div>
+                    <div class="more-content">
+                        <p>Узнаете, как работает flex и как собрать свой адаптивный макет.</p>
+                        <pre><code>.cards-grid { display: flex; gap: 20px; flex-wrap: wrap; }</code></pre>
+                    </div>
+                </article>
+
+                <article class="card" data-category="practice">
+                    <span class="card-category">Практика</span>
+                    <h3>Адаптивная верстка</h3>
+                    <p>Медиазапросы и мобильные меню: сайт, удобный на любом экране.</p>
+                    <div class="card-actions">
+                        <button type="button" class="btn-more">Подробнее</button>
+                    </div>
+                    <div class="more-content">
+                        <p>Разберете бургер-меню этого сайта и научитесь писать собственные @media-правила.</p>
+                        <pre><code>@media (max-width: 700px) {
+  .cards-grid { grid-template-columns: 1fr; }
+}</code></pre>
+                    </div>
+                </article>
+            </div>
+
+            <div class="empty-result" style="display: none;">
+                Ничего не найдено. Измените поиск или фильтр.
+            </div>
+        </section>
+
+        <section class="saved-section">
+            <h2>Мои записи</h2>
+            <p>Здесь хранятся ваши личные заметки по урокам. Записи сохраняются в браузере (localStorage).</p>
+
+            <form id="note-form" class="note-form">
+                <label for="note-title">Название</label>
+                <input type="text" id="note-title" name="note-title" placeholder="Название записи" required>
+                <label for="note-description">Описание</label>
+                <textarea id="note-description" name="note-description" rows="3" placeholder="Описание записи"></textarea>
+                <button type="submit">Добавить</button>
+            </form>
+
+            <ul id="notes-list" class="notes-list"></ul>
+        </section>
+
+        <section class="faq-section">
+            <h2>Частые вопросы</h2>
+            <details>
+                <summary>Нужно ли устанавливать программы для обучения?</summary>
+                <p>Нет. Для старта достаточно блокнота и браузера.</p>
+            </details>
+            <details>
+                <summary>Куда сохраняются «Мои записи»?</summary>
+                <p>В localStorage вашего браузера. Если очистить данные сайта — записи удалятся.</p>
+            </details>
+        </section>
+
+        <div class="page-links">
+            <a href="reference.html" class="btn-nav">Перейти к справочнику тегов</a>
+            <a href="index.html" class="btn-nav">На главную</a>
+            <a href="contacts.html" class="btn-nav">На страницу контактов</a>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2026 Сайт для изучения HTML-верстки. Учебный проект.</p>
+        <p>Связь с автором: <a href="mailto:alexkazancev2022@gmail.com">alexkazancev2022@gmail.com</a></p>
+    </footer>
+
+    <script src="notes.js?v=1.0" defer></script>
+    <script src="materials.js?v=1.0" defer></script>
+    <script src="burger.js?v=1.0" defer></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — Сайт для изучения HTML-верстки</title>
+    <link rel="stylesheet" href="style.css?v=1.0">
+    <link rel="stylesheet" href="practice7.css?v=1.0">
+    <link rel = "icon" href = "images/javascript.png">
+</head>
+<body>
+    <header class="site-header">
+        <button type="button" class="burger" aria-label="Меню">&#8801;</button>
+        <nav class="site-nav">
+            <a href="index.html">Главная</a>
+            <a href="materials.html">Материалы</a>
+            <a href="reference.html">Справочник</a>
+            <a href="contacts.html" class="active">Контакты</a>
+        </nav>
+    </header>
+    <main class="container">
+
+        <section class="page-intro">
+            <h1>Контакты и обратная связь</h1>
+            <p>Учебный проект живёт благодаря вопросам учеников. Здесь собраны все способы
+               связи, график консультаций и форма, через которую можно задать вопрос
+               прямо с сайта.</p>
+        </section>
+
+        <section class="contact-cards">
+            <div class="card">
+                <h3>Электронная почта</h3>
+                <p>Основной канал связи. Отвечаем в течение одного рабочего дня.</p>
+                <p><a href="mailto:study@example.com">study@example.com</a></p>
+            </div>
+            <div class="card">
+                <h3>Консультации</h3>
+                <p>Каждую среду с 18:00 до 20:00 — онлайн-разбор вопросов учеников.</p>
+                <p>Формат: видеосвязь по предварительной записи.</p>
+            </div>
+            <div class="card">
+                <h3>Учебный класс</h3>
+                <p>Очные занятия: ул. Учебная, д. 5, кабинет 301, Екатеринбург.</p>
+                <p>Вторник и четверг, 17:00–19:00.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Как задать вопрос правильно</h2>
+            <p>Чтобы получить быстрый ответ, опишите в сообщении: какую тему вы проходите,
+               какой код уже написали и что именно не получается. Чем точнее вопрос —
+               тем точнее ответ.</p>
+        </section>
+
+        <section class="faq-section">
+            <h2>Частые вопросы</h2>
+            <details>
+                <summary>Можно ли использовать материалы сайта в своих проектах?</summary>
+                <p>Да, учебные материалы можно свободно использовать и изменять. Ссылка на сайт приветствуется, но не обязательна.</p>
+            </details>
+            <details>
+                <summary>Проверяет ли кто-то «Мои записи» с главной страницы материалов?</summary>
+                <p>Нет. Записи хранятся только в вашем браузере и никуда не отправляются — это локальное хранилище localStorage.</p>
+            </details>
+            <details>
+                <summary>Я заполнил форму, но случайно обновил страницу. Что делать?</summary>
+                <p>Ничего: черновик формы автоматически сохраняется в sessionStorage и восстановится после перезагрузки страницы в этой же вкладке.</p>
+            </details>
+        </section>
+
+        <section class="feedback-section">
+            <h2>Форма обратной связи</h2>
+            <p class="draft-hint">Черновик сохраняется автоматически — можно смело обновлять страницу.</p>
+            <form id="feedback-form" class="feedback-form">
+                <div class="form-group">
+                    <label for="feedback-name">Ваше имя</label>
+                    <input type="text" id="feedback-name" class="fb-name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="feedback-email">Эл. почта для ответа</label>
+                    <input type="email" id="feedback-email" class="fb-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="feedback-message">Сообщение</label>
+                    <textarea id="feedback-message" class="fb-message" name="message" required></textarea>
+                </div>
+                <button type="submit">Отправить сообщение</button>
+            </form>
+        </section>
+
+        <div class="page-links">
+            <a href="index.html" class="btn-nav">На главную</a>
+            <a href="reference.html" class="btn-nav">Справочник тегов</a>
+            <a href="materials.html" class="btn-nav">Материалы</a>
+            <a href="contacts.html" class="btn-nav">На страницу контактов</a>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2026 Сайт для изучения HTML-верстки. Учебный проект.</p>
+        <p>Связь с автором: <a href="mailto:alexkazancev2022@gmail.com">alexkazancev2022@gmail.com</a></p>
+    </footer>
+
+    <script src="feedback.js?v=1.0" defer></script>
+    <script src="burger.js?v=1.0" defer></script>
+</body>
+</html>

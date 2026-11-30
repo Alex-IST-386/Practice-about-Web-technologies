@@ -1,0 +1,387 @@
+* {
+    box-sizing: border-box;
+}
+
+html,body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+body {
+    font-family: "Open Sans", Arial, sans-serif;
+    margin: 0 auto;
+    padding: 20px;
+    color: #333;
+    line-height: 1.6;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+header {
+    position: relative;
+    background: #f8f9fa;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+#greeting {
+    text-align: center;
+    font-size: 24px;
+    font-family: monospace;
+    padding: 30px;
+}
+
+#main-title {
+    text-align: center;
+}
+
+.container #item-list{
+    background: #f9f9f9;
+    border: 2px;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 15px;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center; /* Выравниваем по центру по вертикали */
+    gap: 10px; /* Расстояние между галочкой и текстом */
+}
+
+.checkbox-group {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    flex-direction: row !important;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: 20px !important; /* Жестко задаем размер */
+    height: 20px !important;
+    margin: 0 !important;
+    flex-shrink: 0 !important; /* Запрещаем сжимать */
+    cursor: pointer;
+}
+
+.checkbox-group label {
+    margin-bottom: 0 !important;
+    cursor: pointer;
+    line-height: 1.2 !important; /* Чтобы текст не разъезжался */
+}
+
+.selected {
+    background-color: #a0c4ff !important;
+    border: 2px solid #3a86ff !important;
+}
+
+.container h2 {
+    text-align: center;
+}
+
+.container .container-lst1 {
+    background: #f8f9fa;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    padding: 15px;
+    flex: 1;
+}
+
+.container .container-lst2 {
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    flex: 1;
+}
+
+.container-lst1 ul,
+.container-lst2 ul {
+    padding: 0 0 0 20px;
+    margin: 0;
+}
+
+.container-lst1 li,
+.container-lst2 li {
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+
+#move-to-2 {
+    margin: 10px;
+}
+#new-item-input {
+    margin-top: 10px;
+    margin: 15px;
+    border: 1px solid;
+    border-radius: 10px;
+}
+
+#add-item-btn {
+    border-radius: 10px;
+}
+
+.information {
+    text-align: center;
+    font-family: monospace;
+    font-size: 20px;
+    border: 2px solid;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 10px;
+}
+
+.images {
+    align: center;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    display: block;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+nav {
+    background: #e9ecef;
+    padding: 15px;
+    border-radius: 4px;
+    border: 20px;
+    margin: 50px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    padding: 8px 12px;
+}
+
+nav a:hover {
+    background: #ddd;
+    border-radius: 4px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+}
+
+main {
+    padding: 20px;
+}
+
+main h1 {
+    text-align: center;
+}
+
+.content-wrapper {
+    border: 20px;
+    border-radius: 4px;
+    margin: 20px;
+    padding: 10px;
+    background: #e9ecef;
+}
+
+.clock-container {
+    top: 60px;
+    right: 60px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #ffffff;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-family: monospace;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+    position: absolute;
+    z-index: 10;
+}
+
+.clock-icon {
+    font-size: 20px;
+}
+
+#text {
+    text-align: center;
+    border: 20px;
+    border-radius: 4px;
+    color: white;
+    background: blue;
+}
+
+.site-footer a {
+    color: #e2e8f0;
+    text-decoration: none;
+    padding: 4px 10px;
+    border-radius: 6px;
+    transition: background 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.site-footer a:hover {
+    background: #2b6cb0;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(43, 108, 176, 0.45);
+}
+
+
+.form-section {
+    background: #fff;
+    padding: 20px;
+    margin: 20px;
+    border: 1px solid #ddd;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-section input,
+.form-section select,
+.form-section textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.form-section button {
+    background: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.form-section button:hover {
+    background: #0056b3;
+}
+
+footer {
+    text-align: center;
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+    margin: 10px;
+    margin-top: 20px;
+    border-radius: 15px;
+}
+
+.message {
+    padding: 12px 15px;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+.message.error {
+    background: #fdecea;
+    color: #c0392b;
+    border: 1px solid #e6a8a1;
+}
+
+.message.success {
+    background: #e8f8f0;
+    color: #1e8449;
+    border: 1px solid #9fd8b7;
+}
+
+.burger {
+    display: none;
+    font-size: 30px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.lists-wrapper {
+    display: flex;
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .burger {
+        display: block;
+        margin-bottom: 10px;
+        font-size: 30px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        color: #333;
+    }
+
+    nav {
+        margin: 10px;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    nav ul.active {
+        display: flex;
+        flex-direction: column;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+
+    .clock-container {
+        position: static;
+        margin: 15px auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: fit-content;
+        max-width: 300px;
+        font-size: 14px;
+    }
+
+    .lists-wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 0 20px;
+        margin-bottom: 20px;
+    }
+
+    .container #list-elements {
+        margin: 10px;
+    }
+
+    .container #item-list {
+        margin: 10px;
+        padding: 15px;
+    }
+}
+
+@media (max-width: 1379px) {
+    .clock-container {
+        position: static;
+        margin: 15px auto;
+        width: fit-content;
+        font-size: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+#notes-list {
+    list-style: none;
+}

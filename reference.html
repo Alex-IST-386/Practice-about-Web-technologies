@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Справочник — Сайт для изучения HTML-верстки</title>
+    <link rel="stylesheet" href="style.css?v=1.0">
+    <link rel="stylesheet" href="practice7.css?v=1.0">
+    <link rel = "icon" href = "images/css.png">
+</head>
+<body>
+    <header class="site-header">
+        <button type="button" class="burger" aria-label="Меню">&#8801;</button>
+        <nav class="site-nav">
+            <a href="index.html">Главная</a>
+            <a href="materials.html">Материалы</a>
+            <a href="reference.html" class="active">Справочник</a>
+            <a href="contacts.html">Контакты</a>
+        </nav>
+    </header>
+    <main class="container">
+
+        <section class="page-intro">
+            <h1>Справочник тегов и свойств</h1>
+            <p>Краткая шпаргалка по самым нужным тегам HTML и свойствам CSS.</p>
+        </section>
+
+        <section>
+            <h2>Карточки элементов</h2>
+
+            <div class="toolbar tools-panel">
+                <input type="search" id="ref-search" placeholder="Поиск по названию" aria-label="Поиск по названию">
+
+                <label for="ref-category">Категория:</label>
+                <select id="ref-category">
+                    <option value="all">Все</option>
+                    <option value="тег">Тег</option>
+                    <option value="css">CSS</option>
+                </select>
+
+                <label for="ref-sort">Сортировка:</label>
+                <select id="ref-sort">
+                    <option value="default">По умолчанию</option>
+                    <option value="alpha">По алфавиту (А–Я)</option>
+                    <option value="alpha-desc">По алфавиту (Я–А)</option>
+                </select>
+            </div>
+
+            <div class="cards-grid" id="ref-container">
+                <article class="card" data-category="тег">
+                    <span class="card-category">Тег</span>
+                    <h3>&lt;div&gt;</h3>
+                    <p>Блочный контейнер без собственного смысла. Основа для макетов.</p>
+                    <div class="card-actions">
+                        <button type="button" class="btn-more">Подробнее</button>
+                    </div>
+                    <div class="more-content">
+                        <pre><code>&lt;div class="wrapper"&gt;
+  &lt;p&gt;Содержимое&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+                    </div>
+                </article>
+
+                <article class="card" data-category="тег">
+                    <span class="card-category">Тег</span>
+                    <h3>&lt;span&gt;</h3>
+                    <p>Строчный контейнер. Выделяет часть текста, не разрывая строку.</p>
+                    <div class="card-actions">
+                        <button type="button" class="btn-more">Подробнее</button>
+                    </div>
+                    <div class="more-content">
+                        <pre><code>&lt;p&gt;Это &lt;span class="hl"&gt;важно&lt;/span&gt;&lt;/p&gt;</code></pre>
+                    </div>
+                </article>
+
+                <article class="card" data-category="css">
+                    <span class="card-category">CSS</span>
+                    <h3>display</h3>
+                    <p>Определяет, как элемент ведёт себя в потоке: block, inline, flex, none.</p>
+                    <div class="card-actions">
+                        <button type="button" class="btn-more">Подробнее</button>
+                    </div>
+                    <div class="more-content">
+                        <pre><code>.menu {
+  display: flex;
+  justify-content: space-around;
+}</code></pre>
+                    </div>
+                </article>
+
+                <article class="card" data-category="css">
+                    <span class="card-category">CSS</span>
+                    <h3>position</h3>
+                    <p>Позиционирование: static, relative, absolute, fixed.</p>
+                    <div class="card-actions">
+                        <button type="button" class="btn-more">Подробнее</button>
+                    </div>
+                    <div class="more-content">
+                        <pre>
+                            <code>
+                                .clock-container {
+                                    position: absolute;
+                                    top: 60px;
+                                    right: 60px;
+                                }
+                            </code>
+                        </pre>
+                    </div>
+                </article>
+            </div>
+
+            <div class="empty-result" style="display: none;">
+                Ничего не найдено. Попробуйте другой запрос.
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <h2>Справочная информация: частые вопросы</h2>
+            <details>
+                <summary>Чем div отличается от span?</summary>
+                <p>div — блочный элемент. span — строчный, встраивается в текст.</p>
+            </details>
+            <details>
+                <summary>Что важнее: селектор по классу или по id?</summary>
+                <p>id имеет более высокую специфичность, чем класс.</p>
+            </details>
+        </section>
+
+        <div class="page-links">
+            <a href="index.html" class="btn-nav">На главную</a>
+            <a href="contacts.html" class="btn-nav">На страницу контактов</a>
+            <a href="materials.html" class="btn-nav">Перейти к учебным материалам</a>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2026 Сайт для изучения HTML-верстки. Учебный проект.</p>
+        <p>Связь с автором: <a href="mailto:alexkazancev2022@gmail.com">alexkazancev2022@gmail.com</a></p>
+    </footer>
+
+    <script src="reference.js?v=1.0" defer></script>
+    <script src="burger.js?v=1.0" defer></script>
+</body>
+</html>

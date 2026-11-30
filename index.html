@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang = "ru">
+<head>
+    <meta charset = "utf-8">
+    <meta name = "viewport" content = "width=device-width, initial-scale = 1.0">
+    <title>Мой сайт</title>
+    <link rel = "stylesheet" href = "style.css?v=1.0">
+    <link rel = "icon" href = "images/python.png">
+    <script src = "script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class = "information">
+            <h1>Курс Веб-технологий</h1>
+            <p>Сайт для изучения Frontend-разработки</p>
+        </div>
+        <p id = "greeting"></p>
+        <div class = "clock-container">
+            <p>Текущее время (Екатеринбург):</p>
+            <span class = "clock-icon">🕒</span>
+            <span id = "live-clock">00:00:00</span>
+        </div>
+        <div class = "images">
+            <img src="images\frontend.png" alt="Вид Web-технологий">
+        </div>
+    </header>
+    <nav>
+        <button id = "burger-btn" class = "burger">≡</button>
+        <ul id = "nav-menu">
+            <li><a href = "index.html">Главная</a></li>
+            <li><a href = "materials.html">Материалы</a></li>
+            <li><a href = "reference.html">Справочники</a></li>
+            <li><a href = "contacts.html">Контакты</a></li>
+        </ul>
+    </nav>
+    <div class = "container">
+        <h1 id = "main-title">Заголовок страницы</h1>
+        <p id = "main-paragraph">Исходный текст абзаца.</p>
+        <button id = "change-text-btn">Изменить текст</button>
+
+        <hr>
+
+        <h2 id = "list-elements">Список элементов</h2>
+        <ul id = "item-list">
+            <li>Элемент 1</li>
+            <li>Элемент 2</li>
+            <li>Элемент 3</li>
+        </ul>
+
+        <input type = "text" id = "new-item-input" placeholder = "Новый элемент списка">
+        <button id = "add-item-btn">Добавить элемент</button>
+
+        <hr>
+
+        <h2>Перемещение элементов</h2>
+        <p>Выдели элементы (кликни) и нажми кнопку для переноса.</p>
+
+        <div class = "lists-wrapper">
+            <div class = "container-lst1">
+                <h3>Список 1</h3>
+                <ul id = "list-1">
+                    <li>Красный</li>
+                    <li>Зеленый</li>
+                    <li>Синий</li>
+                </ul>
+                <button id = "move-to-2">Перенести вправо &rarr;</button>
+            </div>
+
+            <div class = "container-lst2">
+                <h3>Список 2</h3>
+                <ul id = "list-2">
+                    <li>Желтый</li>
+                </ul>
+                <button id = "move-to-1">&larr; Перенести влево</button>
+            </div>
+        </div>
+    </div>
+
+    <main class = "content-wrapper">
+        <h1>Некоторая информация о сайте</h1>
+        <p id = "day-info"></p>
+
+        <p>На сайте размещены ссылки на полезные материалы для изучения HTML-верстки и CSS для оформления веб-страницы.</p>
+        <p>Кроме того, эта страница тоже может быть полезна для обучения HTML-верстки.</p>
+
+        <h2>Наши преимущества</h2>
+        <ul id = "advantages"></ul>
+        <div id = "text">
+            <h2>Еще некоторая информация</h2>
+            <p>Это просто текст.</p>
+        </div>
+    </main>
+
+    <hr>
+
+    <section class = "form-section">
+        <h2>Форма для регистрации</h2>
+        <form id = "register-form" novalidate>
+            <div class = "form-group">
+                <label for = "username">Введите имя:</label>
+                <input type = "text" id = "username" name = "username" placeholder="Ваше имя" required>
+            </div>
+            <div class = "form-group">
+                <label for = "email">Введите эл. почту:</label>
+                <input type = "email" id = "email" name="email" placeholder="Здесь вводим эл.почту" border="1px solid #000" required>
+            </div>
+            <div class = "form-group">
+                <label for = "password">Введите пароль:</label>
+                <input type = "password" id = "password" name = "password" placeholder = "Введи свой пароль" required>
+            </div>
+            <div class="form-group" style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;">
+                <input type="checkbox" id="agree-rules" name="agree-rules" style="width: 20px; height: 20px; margin: 0; cursor: pointer; flex-shrink: 0;">
+                <label for="agree-rules" style="margin: 0; cursor: pointer; font-weight: normal; line-height: 1.2;">
+                    Согласен с правилами использования сайта
+                </label>
+            </div>
+            <div class = "form-group">
+                <label for = "file">Файл:</label>
+                <input type = "file" id = "file" name="file">
+            </div>
+            <div class = "form-group">
+                <label for = "date">Дата рождения: </label>
+                <input type = "date" id = "date" name = "date">
+            </div>
+            <div class = "form-group">
+                <button type="submit">Отправить</button>
+            </div>
+        </form>
+        <div id = "form-message"></div>
+    </section>
+    <section class = "form-section" style = "margin-top: 20px;">
+        <h2>Зарегистрированные пользователи (с сервера)</h2>
+        <ul id = "users-list" style = "list-style: none; padding: 0;"></ul>
+    </section>
+    <footer>
+        <p id = "footer-text"></p>
+    </footer>
+    <script src="burger.js?v=1.0" defer></script>
+</body>
+</html>
